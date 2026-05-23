@@ -23,3 +23,16 @@ A SQL analytics project based on Netflix movies and TV shows dataset.
 - queries
 - screenshots
 - docs
+
+
+
+## SQL Concepts Used
+
+- GROUP BY
+- HAVING
+- ORDER BY
+- Aggregations
+- Views
+- Stored Procedures
+- Indexing
+- Business Intelligence Queries
